@@ -4,7 +4,7 @@
 
 **إعداد: عبدالعليم جمال**
 
-🌐 الموقع الحي: https://abdelaleem26.github.io/lulu-dental-clinic-landing/
+🌐 الموقع الحي: https://abdelaleem26.github.io/al-ibtisama-dental-clinics-landing/
 
 ## صور من الموقع
 
