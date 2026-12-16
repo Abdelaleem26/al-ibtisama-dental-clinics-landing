@@ -1,271 +1,110 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>عيادات لؤلؤة لطب الأسنان | المنصورة</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e7490'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='32' font-weight='700' fill='%23fff' text-anchor='middle'%3Eل%3C/text%3E%3C/svg%3E">
-<meta property="og:title" content="عيادات لؤلؤة لطب الأسنان | المنصورة">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://abdelaleem26.github.io/portfolio/images/lulu-dental-clinic.jpg">
-<meta name="twitter:card" content="summary_large_image">
-
 <meta name="description" content="عيادات لؤلؤة في المنصورة: كشف، حشو تجميلي، علاج عصب، تبييض وتقويم أسنان على أيدي أطباء متخصصين.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta property="og:title" content="عيادات لؤلؤة لطب الأسنان | المنصورة"><meta property="og:type" content="website">
+<meta property="og:image" content="https://abdelaleem26.github.io/portfolio/images/lulu-dental-clinic.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e7490'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='32' font-weight='700' fill='%23fff' text-anchor='middle'%3Eل%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-/* ---------- المتغيرات ---------- */
-:root{
-  --ink:#10312F;        /* نص غامق */
-  --teal:#0E6B66;       /* اللون الأساسي */
-  --mint:#E6F2EF;       /* خلفية الأقسام */
-  --coral:#E4572E;      /* لون الحجز فقط */
-  --white:#FFFFFF;
-  --muted:#4F6663;
-  --line:#CFE0DC;
-  --serif:"Amiri",serif;
-  --sans:"IBM Plex Sans Arabic","Segoe UI",sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.85;font-size:17px}
-a{color:inherit;text-decoration:none}
-button,input,select{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-.wrap{max-width:1120px;margin-inline:auto;padding-inline:22px}
-h1,h2,h3{font-family:var(--serif);line-height:1.3;font-weight:700}
-
-/* الشريط العلوي */
-.top{background:var(--teal);color:#fff;font-size:14px}
-.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:7px}
-
-/* الهيدر */
-header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:10}
-.nav{display:flex;justify-content:space-between;align-items:center;min-height:72px;gap:14px}
-.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:26px;font-weight:700;color:var(--teal)}
-.brand svg{width:34px;height:34px}
-.links{display:none;gap:28px;font-weight:500}
-.links a:hover{color:var(--teal)}
-.book{background:var(--coral);color:#fff;padding:10px 24px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer}
-@media(min-width:820px){.links{display:flex}}
-
-/* الهيرو */
-.hero{padding:48px 0 0;overflow:hidden}
-.hero .wrap{display:grid;gap:30px;align-items:center}
-.hero h1{font-size:clamp(38px,7vw,64px);margin-bottom:16px;color:var(--teal)}
-.hero p.lead{color:var(--muted);font-size:19px;max-width:46ch;margin-bottom:26px}
-.hero .cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.hero .tel{font-weight:600;color:var(--teal)}
-.tooth{max-width:420px;margin-inline:auto;width:100%}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border-top:1px solid var(--line)}
-.facts div{padding:22px 10px;text-align:center;border-inline-start:1px solid var(--line)}
-.facts div:first-child{border-inline-start:0}
-.facts b{display:block;font-family:var(--serif);font-size:34px;color:var(--teal)}
-.facts span{font-size:14px;color:var(--muted)}
-@media(min-width:880px){.hero .wrap{grid-template-columns:1.2fr .8fr}}
-
-section{padding:76px 0}
-.mint{background:var(--mint)}
-.eyebrow{color:var(--coral);font-weight:600;font-size:14px;margin-bottom:6px}
-.title{font-size:clamp(30px,5vw,44px);margin-bottom:34px;max-width:20ch}
-
-/* الخدمات: قائمة مرقّمة مش كروت */
-.svc{counter-reset:s;border-top:1px solid var(--ink)}
-.svc li{list-style:none;counter-increment:s;display:grid;grid-template-columns:48px 1fr auto;gap:8px 16px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
-.svc li::before{content:counter(s,arabic-indic);font-family:var(--serif);font-size:26px;color:var(--coral)}
-.svc h3{font-size:24px}
-.svc p{grid-column:2;color:var(--muted);font-size:16px}
-.svc .pr{font-weight:600;color:var(--teal);white-space:nowrap}
-@media(min-width:820px){.svc p{grid-column:2/3}.svc{columns:1}}
-
-/* الدكاترة */
-.docs{display:grid;gap:34px}
-.doc{display:flex;gap:18px;align-items:center}
-.avatar{flex:none;width:96px;height:96px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:40px}
-.doc h3{font-size:24px}
-.doc .role{color:var(--coral);font-weight:600;font-size:14px}
-.doc p{color:var(--muted);font-size:15px;line-height:1.7;margin-top:4px}
-@media(min-width:820px){.docs{grid-template-columns:repeat(3,1fr)}.doc{flex-direction:column;align-items:flex-start}.avatar{width:120px;height:120px}}
-
-/* الآراء */
-.quotes{display:grid;gap:34px}
-blockquote{font-family:var(--serif);font-size:24px;line-height:1.6;border-inline-start:4px solid var(--coral);padding-inline-start:18px}
-blockquote footer{font-family:var(--sans);font-size:14px;color:var(--muted);margin-top:10px}
-@media(min-width:820px){.quotes{grid-template-columns:1.3fr 1fr}.quotes blockquote:nth-child(2){margin-top:46px}}
-
-/* الأسئلة */
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::after{content:"+";color:var(--coral);font-size:24px;line-height:1}
-details[open] summary::after{content:"−"}
-details p{margin-top:10px;color:var(--muted);max-width:62ch}
-.faq{max-width:760px}
-
-/* الحجز */
-.booking{display:grid;gap:36px}
-@media(min-width:880px){.booking{grid-template-columns:1fr 1fr;gap:70px}}
-form{display:grid;gap:16px}
-label{font-weight:600;font-size:15px;display:block;margin-bottom:4px}
-.in{width:100%;min-height:50px;padding:0 14px;border:1px solid var(--teal);border-radius:4px;background:#fff}
-.err{color:#B3261E;font-size:14px;min-height:20px}
-.in[aria-invalid=true]{border:2px solid #B3261E}
-.send{background:var(--coral);color:#fff;border:0;min-height:54px;border-radius:4px;font-weight:600;font-size:17px;cursor:pointer}
-.ok{display:none;background:#fff;border:2px solid var(--teal);padding:18px;border-radius:4px}
-.ok.show{display:block}
-.small{font-size:13px;color:var(--muted)}
-.info p{margin-bottom:6px}
-.info h3{font-size:24px;margin:18px 0 6px}
-
-footer.main{background:var(--ink);color:#c9d8d5;padding:28px 0;font-size:14px}
-footer.main .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-
-<script>
-/* =====================================================================
-   بيانات العيادة (عدّلها هنا فقط). الأسعار بالجنيه وهي أمثلة للتجربة.
-   ===================================================================== */
-const CLINIC = {
-  phone: "0100 000 0000",                       // PLACEHOLDER
-  address: "٢٣ شارع الجمهورية، الدور الثاني، المنصورة",
-  hours: "السبت إلى الخميس، من ٤ العصر حتى ١٠ بالليل"
-};
-const SERVICES = [
-  { name:"كشف واستشارة",         desc:"فحص كامل للأسنان واللثة مع أشعة بانوراما لو احتجنا، وخطة علاج مكتوبة بالتكلفة.", price:"٣٠٠ ج.م" },
-  { name:"تنظيف وتلميع",         desc:"إزالة الجير والتصبغات بجهاز الموجات فوق الصوتية، وجلسة واحدة تكفي في الغالب.",   price:"٥٠٠ ج.م" },
-  { name:"حشو تجميلي",           desc:"حشو بلون السن الطبيعي، من غير ما حد يلاحظه.",                                         price:"من ٦٠٠ ج.م" },
-  { name:"علاج عصب",             desc:"على جلسة أو اتنين بالتخدير الموضعي، مع تلبيسة بعدها لحماية السن.",                    price:"من ١٨٠٠ ج.م" },
-  { name:"تبييض بالليزر",        desc:"جلسة ساعة ونص، وبتشوف الفرق في نفس اليوم.",                                           price:"٣٥٠٠ ج.م" },
-  { name:"تقويم الأسنان",        desc:"تقويم معدني أو شفاف، والتكلفة بتتقسّم على شهور المتابعة.",                           price:"من ٢٥٠٠٠ ج.م" }
-];
-const DOCTORS = [
-  { n:"د. سلمى عادل", role:"استشاري علاج جذور وتجميل", bio:"ماجستير طب الفم والأسنان من جامعة المنصورة، خبرة أكتر من ١٢ سنة.", init:"س" },
-  { n:"د. كريم فتحي", role:"أخصائي تقويم الأسنان",     bio:"بيتابع حالات الأطفال والكبار، ومهتم بالتقويم الشفاف.",           init:"ك" },
-  { n:"د. منى الشافعي", role:"أخصائي أسنان الأطفال",   bio:"بتتعامل مع الصغيرين بهدوء، وبتشرحلهم كل خطوة قبل ما تبدأ.",       init:"م" }
-];
-const QUOTES = [
-  { t:"كنت خايفة جدًا من علاج العصب، وفي الآخر ما حسّيتش بحاجة. الدكتورة شرحتلي كل خطوة.", by:"هدى ر.، المنصورة" },
-  { t:"مواعيدهم مظبوطة ومفيش زحمة. وكل حاجة اتقالت لي في الأسعار من الأول.", by:"أحمد ع.، طلخا" }
-];
-const FAQ = [
-  { q:"هل الكشف بيحتاج حجز؟", a:"أيوه، بنحجز مواعيد عشان ماحدش يستنى. ممكن تحجز من الفورم تحت أو بالتليفون." },
-  { q:"التنظيف بيضر الأسنان؟", a:"لأ، لو اتعمل صح. بنستخدم جهاز موجات فوق صوتية وبعدين تلميع، وممكن تحس بحساسية بسيطة يوم أو اتنين." },
-  { q:"تقدر تقسّط تكلفة التقويم؟", a:"أيوه، بنقسّم التكلفة على شهور المتابعة بعد ما ندفع مقدّم، والتفاصيل بتتكتب في الكشف." },
-  { q:"عندكم حجز طوارئ؟", a:"لو عندك ألم شديد كلمنا على الرقم وهنحاول نوفرلك أقرب ميعاد في نفس اليوم." }
-];
-</script>
-
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Cairo,sans-serif;color:#10312f;background:#f7fbfb;line-height:1.9}
+.wrap{width:min(1140px,92%);margin:auto}.top{background:linear-gradient(90deg,#0b5e63,#0e7490);color:#fff;font-size:14px}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);border-bottom:1px solid #dcebe7}
+.nav{display:flex;justify-content:space-between;align-items:center;height:76px;gap:14px}.brand{display:flex;align-items:center;gap:10px;font-size:28px;font-weight:900;color:#0b5e63;text-decoration:none}.brand svg{width:38px;height:38px}
+.links{display:flex;gap:28px}.links a{color:#10312f;text-decoration:none;font-weight:700}.links a:hover{color:#0e7490}
+.btn{display:inline-block;padding:13px 30px;border-radius:999px;text-decoration:none;font-weight:800;border:0;cursor:pointer;transition:.25s;font-family:inherit;font-size:16px}.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(11,94,99,.2)}
+.btn-main{background:linear-gradient(135deg,#e4572e,#f2762e);color:#fff}.btn-teal{background:linear-gradient(135deg,#0b5e63,#0e9aa7);color:#fff}
+.hero{position:relative;overflow:hidden;background:radial-gradient(800px 460px at 88% -10%,#bfe9ec 0,transparent 60%),linear-gradient(160deg,#eef8f8,#fff);padding:72px 0 52px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}.eyebrow{color:#e4572e;font-weight:800;margin-bottom:8px}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.25;font-weight:900;color:#0b4f54}.lead{color:#4f6663;font-size:20px;max-width:32em;margin:18px 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}.tel{font-weight:800;color:#0b5e63;text-decoration:none}
+.tooth-card{background:#fff;border:1px solid #dcebe7;border-radius:36px;padding:34px;box-shadow:0 28px 60px rgba(11,94,99,.13);text-align:center}.tooth{width:min(300px,80%)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}.fact{background:#fff;border:1px solid #dcebe7;border-radius:22px;padding:22px;text-align:center}.fact b{display:block;font-size:36px;color:#0b5e63}.fact span{color:#4f6663}
+section{padding:84px 0}.mint{background:linear-gradient(180deg,#eaf5f4,#f7fbfb)}.title{font-size:clamp(30px,4.5vw,46px);font-weight:900;color:#0b4f54;margin-bottom:40px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.svc{background:#fff;border:1px solid #dcebe7;border-radius:26px;padding:30px;transition:.25s}.svc:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(11,94,99,.13)}.svc .ic{font-size:32px}.svc h3{color:#0b4f54;margin:8px 0 6px}.svc p{color:#4f6663;font-size:15px}.pr{display:inline-block;margin-top:14px;background:#e6f4f4;color:#0b5e63;font-weight:800;border-radius:999px;padding:2px 16px}
+.small{color:#4f6663;font-size:14px;margin-top:18px}
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.doc{background:#fff;border:1px solid #dcebe7;border-radius:26px;padding:32px;text-align:center}.avatar{width:104px;height:104px;margin:0 auto 16px;border-radius:50%;background:linear-gradient(135deg,#0b5e63,#0e9aa7);color:#fff;display:grid;place-items:center;font-size:44px;font-weight:900;box-shadow:0 16px 34px rgba(11,94,99,.25)}.doc .role{color:#e4572e;font-weight:800}.doc p{color:#4f6663}
+.quotes{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}blockquote{background:#fff;border-radius:26px;padding:34px;font-size:22px;font-weight:700;color:#0b4f54;border:1px solid #dcebe7}blockquote footer{font-size:15px;color:#4f6663;margin-top:14px;font-weight:600}
+.faq{max-width:800px}details{background:#fff;border:1px solid #dcebe7;border-radius:18px;padding:18px 24px;margin-bottom:12px}summary{cursor:pointer;font-weight:800;font-size:18px;list-style:none}details p{color:#4f6663;margin-top:8px}
+.booking{display:grid;grid-template-columns:1fr 1fr;gap:48px}.card{background:#fff;border:1px solid #dcebe7;border-radius:28px;padding:36px;box-shadow:0 18px 44px rgba(11,94,99,.08)}
+form{display:grid;gap:16px}label{font-weight:800;display:block;margin-bottom:4px}.in{width:100%;min-height:52px;padding:0 16px;border:1.5px solid #cfe3dd;border-radius:14px;background:#fbfdfd;font-family:inherit}.in:focus{outline:3px solid #bfe9ec;border-color:#0e7490}
+.err{color:#b3261e;font-size:14px;min-height:20px}.ok{display:none;background:#e6f4f4;border:2px solid #0b5e63;border-radius:16px;padding:18px}.ok.show{display:block}
+.info h3{color:#0b4f54;margin:20px 0 4px}.info h3:first-child{margin-top:0}.info p{color:#4f6663}
+footer.main{background:#0b2e30;color:#c9d8d5;padding:26px 0}.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:900px){.links{display:none}.hero-grid,.booking,.quotes{grid-template-columns:1fr}.svc-grid,.docs{grid-template-columns:1fr 1fr}section{padding:62px 0}}
+@media(max-width:560px){.svc-grid,.docs,.facts{grid-template-columns:1fr}.top .wrap{justify-content:center;text-align:center}}
+</style></head><body>
 <div class="top"><div class="wrap"><span id="hrs"></span><span id="adr"></span></div></div>
-
-<header><div class="wrap nav">
-  <a class="brand" href="#top" aria-label="لؤلؤة">
-    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4c-5-3-12-1-13 6-1 6 2 9 3 14 1 5 2 12 5 12 3 0 3-8 5-8s2 8 5 8c3 0 4-7 5-12 1-5 4-8 3-14-1-7-8-9-13-6z" fill="none" stroke="#0E6B66" stroke-width="2.4" stroke-linejoin="round"/></svg>
-    لؤلؤة
-  </a>
-  <nav class="links" aria-label="القائمة"><a href="#services">الخدمات</a><a href="#doctors">الأطباء</a><a href="#faq">أسئلة شائعة</a><a href="#booking">احجز</a></nav>
-  <a class="book" href="#booking">احجز كشف</a>
-</div></header>
-
+<header><div class="wrap nav"><a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4c-5-3-12-1-13 6-1 6 2 9 3 14 1 5 2 12 5 12 3 0 3-8 5-8s2 8 5 8c3 0 4-7 5-12 1-5 4-8 3-14-1-7-8-9-13-6z" fill="#e6f4f4" stroke="#0b5e63" stroke-width="2.4" stroke-linejoin="round"/></svg>لؤلؤة</a>
+<nav class="links"><a href="#services">الخدمات</a><a href="#doctors">الأطباء</a><a href="#faq">أسئلة شائعة</a><a href="#booking">احجز</a></nav>
+<a class="btn btn-main" href="#booking">احجز كشف</a></div></header>
 <main id="top">
-<section class="hero" style="padding-bottom:0"><div class="wrap">
-  <div>
-    <p class="eyebrow">عيادات أسنان في المنصورة</p>
-    <h1>ابتسامتك تستاهل<br>إيد حنينة</h1>
-    <p class="lead">كشف بخطة مكتوبة وأسعار واضحة، وعلاج من غير وجع على قد ما نقدر. مواعيدنا بتبدأ من العصر عشان تيجي بعد الشغل والجامعة.</p>
-    <div class="cta"><a class="book" href="#booking">احجز كشف</a><a class="tel" id="telLink" href="#booking"></a></div>
-  </div>
-  <svg class="tooth" viewBox="0 0 320 320" role="img" aria-label="رسم لسن">
-    <circle cx="160" cy="160" r="150" fill="#E6F2EF"/>
-    <path d="M160 70c-30-20-72-8-76 32-3 36 14 56 20 86 6 32 12 66 30 66 18 0 18-50 26-50s8 50 26 50c18 0 24-34 30-66 6-30 23-50 20-86-4-40-46-52-76-32z" fill="#fff" stroke="#0E6B66" stroke-width="6" stroke-linejoin="round"/>
-    <path d="M120 105c8-8 20-10 30-6" stroke="#0E6B66" stroke-width="5" stroke-linecap="round" fill="none" opacity=".35"/>
-    <circle cx="258" cy="86" r="9" fill="#E4572E"/><circle cx="62" cy="250" r="6" fill="#0E6B66"/>
-  </svg>
-</div>
-<div class="wrap"><div class="facts">
-  <div><b>١٢</b><span>سنة خبرة</span></div>
-  <div><b>٦ آلاف</b><span>مريض اتعالج عندنا</span></div>
-  <div><b>٣</b><span>أطباء متخصصين</span></div>
-</div></div></section>
-
-<section id="services" class="mint"><div class="wrap">
-  <p class="eyebrow">الخدمات والأسعار</p>
-  <h2 class="title">إيه اللي نقدر نعمله ليك</h2>
-  <ol class="svc" id="svc" style="padding:0"></ol>
-  <p class="small" style="margin-top:16px">الأسعار تقريبية وتتحدد بعد الكشف حسب حالة كل سن.</p>
+<section class="hero"><div class="wrap"><div class="hero-grid"><div>
+<p class="eyebrow">عيادات أسنان في المنصورة</p><h1>ابتسامتك تستاهل<br>إيد حنينة</h1>
+<p class="lead">كشف بخطة مكتوبة وأسعار واضحة، وعلاج من غير وجع على قد ما نقدر. مواعيدنا بتبدأ من العصر عشان تيجي بعد الشغل والجامعة.</p>
+<div class="cta"><a class="btn btn-main" href="#booking">احجز كشف</a><a class="tel" id="telLink" href="#booking"></a></div></div>
+<div class="tooth-card"><svg class="tooth" viewBox="0 0 320 320" role="img" aria-label="رسم لسن"><circle cx="160" cy="160" r="150" fill="#e6f4f4"/><path d="M160 70c-30-20-72-8-76 32-3 36 14 56 20 86 6 32 12 66 30 66 18 0 18-50 26-50s8 50 26 50c18 0 24-34 30-66 6-30 23-50 20-86-4-40-46-52-76-32z" fill="#fff" stroke="#0b5e63" stroke-width="6" stroke-linejoin="round"/><path d="M120 105c8-8 20-10 30-6" stroke="#0b5e63" stroke-width="5" stroke-linecap="round" fill="none" opacity=".35"/><circle cx="258" cy="86" r="9" fill="#e4572e"/><circle cx="62" cy="250" r="6" fill="#0b5e63"/></svg></div></div>
+<div class="facts"><div class="fact"><b>١٢</b><span>سنة خبرة</span></div><div class="fact"><b>٦ آلاف</b><span>مريض اتعالج عندنا</span></div><div class="fact"><b>٣</b><span>أطباء متخصصين</span></div></div>
 </div></section>
 
-<section id="doctors"><div class="wrap">
-  <p class="eyebrow">الأطباء</p>
-  <h2 class="title">اللي هيتابعوا معاك</h2>
-  <div class="docs" id="docs"></div>
-</div></section>
+<section id="services" class="mint"><div class="wrap"><p class="eyebrow">الخدمات والأسعار</p><h2 class="title">إيه اللي نقدر نعمله ليك</h2>
+<div class="svc-grid" id="svc"></div><p class="small">الأسعار تقريبية وتتحدد بعد الكشف حسب حالة كل سن.</p></div></section>
 
-<section class="mint"><div class="wrap">
-  <p class="eyebrow">آراء المرضى</p>
-  <div class="quotes" id="quotes"></div>
-</div></section>
+<section id="doctors"><div class="wrap"><p class="eyebrow">الأطباء</p><h2 class="title">اللي هيتابعوا معاك</h2><div class="docs" id="docs"></div></div></section>
 
-<section id="faq"><div class="wrap">
-  <p class="eyebrow">أسئلة شائعة</p>
-  <h2 class="title">قبل ما تحجز</h2>
-  <div class="faq" id="faqList"></div>
-</div></section>
+<section class="mint"><div class="wrap"><p class="eyebrow">آراء المرضى</p><div class="quotes" id="quotes"></div></div></section>
 
-<section id="booking" class="mint"><div class="wrap booking">
-  <div>
-    <p class="eyebrow">الحجز</p>
-    <h2 class="title">احجز ميعادك</h2>
-    <form id="f" novalidate>
-      <div><label for="n">الاسم</label><input class="in" id="n" autocomplete="name"><p class="err" id="en"></p></div>
-      <div><label for="p">رقم الموبايل</label><input class="in" id="p" inputmode="numeric" maxlength="11" dir="ltr" style="text-align:start" autocomplete="tel"><p class="err" id="ep"></p></div>
-      <div><label for="s">الخدمة</label><select class="in" id="s"></select></div>
-      <div><label for="d">اليوم المناسب</label><select class="in" id="d">
-        <option>السبت</option><option>الأحد</option><option>الاثنين</option><option>الثلاثاء</option><option>الأربعاء</option><option>الخميس</option></select></div>
-      <button class="send" type="submit">أكّد الحجز</button>
-      <p class="small">نسخة تجريبية: البيانات مش بتتبعت لأي مكان.</p>
-    </form>
-    <div class="ok" id="ok" role="status"></div>
-  </div>
-  <div class="info">
-    <h3>العنوان</h3><p id="adr2"></p>
-    <h3>المواعيد</h3><p id="hrs2"></p>
-    <h3>التليفون</h3><p dir="ltr" style="text-align:start" id="ph2"></p>
-  </div>
-</div></section>
-</main>
+<section id="faq"><div class="wrap"><p class="eyebrow">أسئلة شائعة</p><h2 class="title">قبل ما تحجز</h2><div class="faq" id="faqList"></div></div></section>
 
-<footer class="main"><div class="wrap"><span>© ٢٠٢٦ عيادات لؤلؤة لطب الأسنان</span><span>الأسعار والأسماء أمثلة للعرض</span></div></footer>
-
+<section id="booking" class="mint"><div class="wrap"><div class="booking">
+<div class="card"><p class="eyebrow">الحجز</p><h2 class="title" style="margin-bottom:24px">احجز ميعادك</h2>
+<form id="f" novalidate>
+<div><label for="n">الاسم</label><input class="in" id="n" autocomplete="name"><p class="err" id="en"></p></div>
+<div><label for="p">رقم الموبايل</label><input class="in" id="p" inputmode="numeric" maxlength="11" dir="ltr" autocomplete="tel"><p class="err" id="ep"></p></div>
+<div><label for="s">الخدمة</label><select class="in" id="s"></select></div>
+<div><label for="d">اليوم المناسب</label><select class="in" id="d"><option>السبت</option><option>الأحد</option><option>الاثنين</option><option>الثلاثاء</option><option>الأربعاء</option><option>الخميس</option></select></div>
+<button class="btn btn-main" type="submit">أكّد الحجز</button><p class="small">نسخة تجريبية: البيانات مش بتتبعت لأي مكان.</p></form>
+<div class="ok" id="ok" role="status"></div></div>
+<div class="card info"><h3>العنوان</h3><p id="adr2"></p><h3>المواعيد</h3><p id="hrs2"></p><h3>التليفون</h3><p dir="ltr" style="text-align:start" id="ph2"></p></div>
+</div></div></section></main>
+<footer class="main"><div class="wrap foot"><span>© ٢٠٢٦ عيادات لؤلؤة لطب الأسنان</span><span>الأسعار والأسماء أمثلة للعرض</span></div></footer>
 <script>
-/* ---------- العرض ---------- */
-const $ = s => document.querySelector(s);
-$("#hrs").textContent = CLINIC.hours; $("#adr").textContent = CLINIC.address;
-$("#hrs2").textContent = CLINIC.hours; $("#adr2").textContent = CLINIC.address; $("#ph2").textContent = CLINIC.phone;
-$("#telLink").textContent = "أو كلّمنا: " + CLINIC.phone;
-$("#svc").innerHTML = SERVICES.map(s=>`<li><h3>${s.name}</h3><span class="pr">${s.price}</span><p>${s.desc}</p></li>`).join("");
-$("#docs").innerHTML = DOCTORS.map(d=>`<div class="doc"><div class="avatar" aria-hidden="true">${d.init}</div><div><h3>${d.n}</h3><p class="role">${d.role}</p><p>${d.bio}</p></div></div>`).join("");
-$("#quotes").innerHTML = QUOTES.map(q=>`<blockquote>${q.t}<footer>${q.by}</footer></blockquote>`).join("");
-$("#faqList").innerHTML = FAQ.map(f=>`<details><summary>${f.q}</summary><p>${f.a}</p></details>`).join("");
-$("#s").innerHTML = SERVICES.map(s=>`<option>${s.name}</option>`).join("");
-
-/* ---------- نموذج الحجز ---------- */
-const latin = s => s.replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d));
-$("#p").addEventListener("input", e => e.target.value = latin(e.target.value).replace(/\D/g,"").slice(0,11));
-$("#f").addEventListener("submit", e => {
-  e.preventDefault();
-  const n = $("#n").value.trim(), p = $("#p").value;
-  const okN = n.length >= 3, okP = /^01[0125]\d{8}$/.test(p);
-  $("#en").textContent = okN ? "" : "اكتب اسمك عشان نعرف نناديك.";
-  $("#ep").textContent = okP ? "" : "رقم الموبايل لازم يكون ١١ رقم ويبدأ بـ 01.";
-  $("#n").setAttribute("aria-invalid", !okN); $("#p").setAttribute("aria-invalid", !okP);
-  if (!okN) return $("#n").focus(); if (!okP) return $("#p").focus();
-  const box = $("#ok"); box.classList.add("show");
-  box.textContent = `تمام يا ${n}. ده عرض تجريبي، فمفيش حجز اتسجل. في الموقع الحقيقي هنكلمك على ${p} لتأكيد يوم ${$("#d").value} لـ ${$("#s").value}.`;
-  $("#f").style.display = "none";
-});
-</script>
-</body>
-</html>
+const CLINIC={phone:"0100 000 0000",address:"٢٣ شارع الجمهورية، الدور الثاني، المنصورة",hours:"السبت إلى الخميس، من ٤ العصر حتى ١٠ بالليل"};
+const SERVICES=[
+["🔍","كشف واستشارة","فحص كامل للأسنان واللثة مع أشعة بانوراما لو احتجنا، وخطة علاج مكتوبة بالتكلفة.","٣٠٠ ج.م"],
+["✨","تنظيف وتلميع","إزالة الجير والتصبغات بجهاز الموجات فوق الصوتية، وجلسة واحدة تكفي في الغالب.","٥٠٠ ج.م"],
+["🦷","حشو تجميلي","حشو بلون السن الطبيعي، من غير ما حد يلاحظه.","من ٦٠٠ ج.م"],
+["🩺","علاج عصب","على جلسة أو اتنين بالتخدير الموضعي، مع تلبيسة بعدها لحماية السن.","من ١٨٠٠ ج.م"],
+["💎","تبييض بالليزر","جلسة ساعة ونص، وبتشوف الفرق في نفس اليوم.","٣٥٠٠ ج.م"],
+["😁","تقويم الأسنان","تقويم معدني أو شفاف، والتكلفة بتتقسّم على شهور المتابعة.","من ٢٥٠٠٠ ج.م"]];
+const DOCTORS=[
+["س","د. سلمى عادل","استشاري علاج جذور وتجميل","ماجستير طب الفم والأسنان من جامعة المنصورة، خبرة أكتر من ١٢ سنة."],
+["ك","د. كريم فتحي","أخصائي تقويم الأسنان","بيتابع حالات الأطفال والكبار، ومهتم بالتقويم الشفاف."],
+["م","د. منى الشافعي","أخصائي أسنان الأطفال","بتتعامل مع الصغيرين بهدوء، وبتشرحلهم كل خطوة قبل ما تبدأ."]];
+const QUOTES=[
+["كنت خايفة جدًا من علاج العصب، وفي الآخر ما حسّيتش بحاجة. الدكتورة شرحتلي كل خطوة.","هدى ر.، المنصورة"],
+["مواعيدهم مظبوطة ومفيش زحمة. وكل حاجة اتقالت لي في الأسعار من الأول.","أحمد ع.، طلخا"]];
+const FAQ=[
+["هل الكشف بيحتاج حجز؟","أيوه، بنحجز مواعيد عشان ماحدش يستنى. ممكن تحجز من الفورم تحت أو بالتليفون."],
+["التنظيف بيضر الأسنان؟","لأ، لو اتعمل صح. بنستخدم جهاز موجات فوق صوتية وبعدين تلميع، وممكن تحس بحساسية بسيطة يوم أو اتنين."],
+["تقدر تقسّط تكلفة التقويم؟","أيوه، بنقسّم التكلفة على شهور المتابعة بعد ما ندفع مقدّم، والتفاصيل بتتكتب في الكشف."],
+["عندكم حجز طوارئ؟","لو عندك ألم شديد كلمنا على الرقم وهنحاول نوفرلك أقرب ميعاد في نفس اليوم."]];
+const $=s=>document.querySelector(s);
+$("#hrs").textContent=CLINIC.hours;$("#adr").textContent=CLINIC.address;$("#hrs2").textContent=CLINIC.hours;$("#adr2").textContent=CLINIC.address;$("#ph2").textContent=CLINIC.phone;
+$("#telLink").textContent="أو كلّمنا: "+CLINIC.phone;
+$("#svc").innerHTML=SERVICES.map(s=>`<article class="svc"><div class="ic">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p><span class="pr">${s[3]}</span></article>`).join("");
+$("#docs").innerHTML=DOCTORS.map(d=>`<div class="doc"><div class="avatar">${d[0]}</div><h3>${d[1]}</h3><p class="role">${d[2]}</p><p>${d[3]}</p></div>`).join("");
+$("#quotes").innerHTML=QUOTES.map(q=>`<blockquote>${q[0]}<footer>${q[1]}</footer></blockquote>`).join("");
+$("#faqList").innerHTML=FAQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+$("#s").innerHTML=SERVICES.map(s=>`<option>${s[1]}</option>`).join("");
+const latin=s=>s.replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d));
+$("#p").addEventListener("input",e=>e.target.value=latin(e.target.value).replace(/\D/g,"").slice(0,11));
+$("#f").addEventListener("submit",e=>{e.preventDefault();const n=$("#n").value.trim(),p=$("#p").value;
+const okN=n.length>=3,okP=/^01[0125]\d{8}$/.test(p);
+$("#en").textContent=okN?"":"اكتب اسمك عشان نعرف نناديك.";$("#ep").textContent=okP?"":"رقم الموبايل لازم يكون ١١ رقم ويبدأ بـ 01.";
+if(!okN)return $("#n").focus();if(!okP)return $("#p").focus();
+const box=$("#ok");box.classList.add("show");
+box.textContent=`تمام يا ${n}. ده عرض تجريبي، فمفيش حجز اتسجل. في الموقع الحقيقي هنكلمك على ${p} لتأكيد يوم ${$("#d").value} لـ ${$("#s").value}.`;
+$("#f").style.display="none";});
+</script></body></html>
